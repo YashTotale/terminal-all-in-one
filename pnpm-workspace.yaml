@@ -2,4 +2,3 @@
 allowBuilds:
   "@vscode/vsce-sign": true
   esbuild: true
-  keytar: true

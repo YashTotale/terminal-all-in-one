@@ -7,6 +7,10 @@ The format of this Change Log is based on [Keep a Changelog](http://keepachangel
 
 ### [Unreleased]
 
+#### Changed
+
+- Updated the tools used to test and package the extension. Extension behavior is unchanged.
+
 ---
 
 ### [2.0.1] - (2026-11-07)
